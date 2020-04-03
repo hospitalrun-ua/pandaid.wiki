@@ -1,5 +1,6 @@
 Stack | Technology | Decision | Comment
 --- | --- | --- | ---
+Language | Typescript | `Decided` |
 Backend | **NodeJS** | `Decided` | Quick to set up, popular, easy for front-end to read backend code
 Frontend | **React** | `Decided` | Popular, easy to work with
 Repository | **Monorepo** | `Decided` | Front-end and back-end are together
