@@ -10,6 +10,8 @@ POST | /logout
 **OrderRequest**
 GET | /requests?search='' | - | _See Requests search_ | Search Requests ( by item name, by location, by beneficiary name, by organization name). Alternative GET /search?q=''
 POST | /requests | _See create request_
+PUT  | /requests/{id} | | | Update item
+PUT | /requests/{is}/status | | | Update item status
 
 ### Authentication method
 TBD
