@@ -8,13 +8,30 @@ Method | URL | RequestBody | Response | Comment
 POST | /login
 POST | /logout
 **OrderRequest**
-GET | /requests?search='' | | | Search Requests ( by item name, by location, by beneficiary name, by organization name). Alternative GET /search?q=''
+GET | /requests?search='' | - | _See Requests search_ | Search Requests ( by item name, by location, by beneficiary name, by organization name). Alternative GET /search?q=''
 POST | /requests | _See create request_
 
 ### Authentication method
 TBD
 
-### Create request object
+### RequestsItems search
+Do we want pagination?
+```javascript
+{
+   items: [{
+      "id": number,
+      "name": string,
+      "quantity": number,
+      "quantityCovered": number,
+      "price"?: number,
+      "state": RequestStateEnum,
+      "beneficiary"?: {}
+      "contactPerson": {}
+   }]
+}
+```
+
+### Create request items
 ```javascript
 {
    "beneficiary": {
