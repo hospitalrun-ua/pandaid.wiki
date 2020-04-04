@@ -38,7 +38,7 @@ Do we want pagination?
 {
    "beneficiary": {
       name: string,
-      adress: string
+      address: string
    },
    "contactPerson"?: { //optional(if different from current user)
       name: string, //Ivan Ivanox - контактна особа з організаціі 
