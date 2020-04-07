@@ -19,6 +19,7 @@ PUT  | /requests/{id} | | | Update request| supervisor
 DELETE  | /requests/{id} | | | Delete request | supervisor
 GET | /items?search= | || Search Items ( by item name, by location, by beneficiary name, by organization name). Alternative GET /search?q='' | any
 GET | /beneficiaries?search= | - |  | search for beneficiary by region county and postal code used when creating request | supervisor
+POST | /propose_help |  |  | guest fills up the form with contact data this data will be visible in supervisor dashboard | any
 
 TBD:
 search response pagination    
