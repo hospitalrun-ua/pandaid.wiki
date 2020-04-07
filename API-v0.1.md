@@ -12,6 +12,7 @@ GET | /requests?search='' | - | _See Requests search_ | Search Requests ( by ite
 POST | /requests | _See create request_
 PUT  | /requests/{id} | | | Update item
 PUT | /requests/{is}/status | | | Update item status
+GET | /items?search=
 
 ### Authentication method
 TBD
