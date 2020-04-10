@@ -16,13 +16,14 @@ GET | /requests?search= | - || Search Requests ( by item name, by location, by b
 GET | /requests/{id} | - || get requqest by id | supervisor
 POST | /requests | | || supervisor
 PUT  | /requests/{id} | | | Update request| supervisor
+PUT | /requests/{id}/status | | | Update request status | supervisor
 DELETE  | /requests/{id} | | | Delete request | supervisor
 GET | /items?search= | || Search Items ( by item name, by location, by beneficiary name, by organization name). Alternative GET /search?q='' | any
-GET | /beneficiaries?search= | - |  | search for beneficiary by region county and postal code used when creating request | supervisor
 POST | /propose_help |  |  | guest fills up the form with contact data, this data will be visible in supervisor's dashboard | any
+GET | /beneficiaries?search= | - |  | search for beneficiary by region county and postal code used when creating request | supervisor
 
 TBD:
 search response pagination    
-contact person of request is defferent from current user  
+contact person of request is different from current user  
 partial coverage of request  
 price of items  
