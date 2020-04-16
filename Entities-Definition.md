@@ -28,7 +28,6 @@ Diagram PlantUML code
 ' * - not null
 
 entity "Organization" as org {
-  *id : number <<generated>>
   --
   *name : text
   description : text
@@ -39,8 +38,7 @@ entity "Beneficiary" as ben {
   --
   *name : text
   *adress : text
-  *latlong: number
-  *isPrivate: boolean
+  *location: [lat,lgn]
   contacts: []
 }
 
@@ -57,19 +55,17 @@ entity "User:Volunteer " as uVol {
   contacts: []
 }
 
-entity "RequestItem" as req {
-  --
-  *name : text
-  *count: number
-  *status: StatusEnum
-  *isPrivate: boolean
+entity "Request" as req {
+    --
+    *privacy: PrivacyEnum
+    *status: ReqStatusEnum
 }
 
-entity "RequestItem" as req {
+entity "Item" as item {
   --
   *name : text
   *count: number
-  *status: StatusEnum
+  *status: ItemStatusEnum
 }
 
 entity "Offer" as offer {
@@ -96,11 +92,11 @@ entity "OfferStateLog" as offerLog {
 
 
 org ||--|{ uSup
-org }o--o{ ben
 org ||--o{ req
 ben ||--o{ req
-req ||--|{ reqLog
-req |o--|{ offer
+req ||--|{ item
+item ||--|{ reqLog
+item |o--|{ offer
 uVol |o--o{ offer
 offer ||--|{ offerLog
 
